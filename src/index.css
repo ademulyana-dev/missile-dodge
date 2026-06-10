@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+@theme {
+  --font-press-start: 'Press Start 2P', monospace;
+}
+
