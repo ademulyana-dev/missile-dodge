@@ -1,0 +1,6 @@
+{
+  "name": "Missile Dodge",
+  "description": "A 2D game where you control a ship avoiding tracking missiles to survive as long as possible.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
